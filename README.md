@@ -1,0 +1,1 @@
+# verifica-o-de-signos
