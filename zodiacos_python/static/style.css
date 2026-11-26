@@ -1,0 +1,242 @@
+/* ========================================
+   Estilos próprios - Descubra seu Signo
+   ======================================== */
+
+:root {
+    --cor-primaria: #5a189a;
+    --cor-secundaria: #9d4edd;
+    --cor-destaque: #c77dff;
+    --cor-fundo: #f8f0fc;
+    --cor-texto: #2b2d42;
+    --sombra: 0 10px 30px rgba(90, 24, 154, 0.15);
+    --borda-radius: 1.25rem;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #f8f0fc 0%, #e0aaff 50%, #c77dff 100%);
+    min-height: 100vh;
+    color: var(--cor-texto);
+}
+
+/* ===== Página inicial ===== */
+.hero-card {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    border: none;
+    border-radius: var(--borda-radius);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+}
+
+.hero-card .card-header {
+    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+    color: white;
+    border: none;
+    padding: 1.75rem 1.5rem;
+}
+
+.hero-card .card-header h1 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin: 0;
+}
+
+.hero-card .card-body {
+    padding: 2.5rem 2rem;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--cor-primaria);
+}
+
+.form-control {
+    border-radius: 0.75rem;
+    border: 2px solid #e9d5ff;
+    padding: 0.75rem 1rem;
+    transition: all 0.25s ease;
+}
+
+.form-control:focus {
+    border-color: var(--cor-secundaria);
+    box-shadow: 0 0 0 0.25rem rgba(157, 78, 221, 0.25);
+}
+
+.btn-descobrir {
+    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+    border: none;
+    border-radius: 0.75rem;
+    padding: 0.85rem 2rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(90, 24, 154, 0.35);
+}
+
+.btn-descobrir:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(90, 24, 154, 0.45);
+    background: linear-gradient(135deg, #4a148c, #7b2cbf);
+}
+
+.btn-descobrir:active {
+    transform: translateY(0);
+}
+
+/* ===== Página de resultado ===== */
+.resultado-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border: none;
+    border-radius: var(--borda-radius);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+}
+
+.resultado-header {
+    padding: 2.5rem 1.5rem;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.resultado-header .icone-signo {
+    font-size: 4.5rem;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.resultado-header h1 {
+    font-weight: 800;
+    font-size: 2.75rem;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.resultado-header .periodo {
+    opacity: 0.9;
+    font-size: 1.1rem;
+    margin-top: 0.35rem;
+}
+
+.badge-elemento {
+    display: inline-block;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(4px);
+    padding: 0.35rem 1rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    background: #f8f0fc;
+    border-radius: 1rem;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.info-item:hover {
+    transform: translateY(-3px);
+}
+
+.info-item .label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #7b2cbf;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+
+.info-item .valor {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--cor-texto);
+}
+
+.descricao-box {
+    background: linear-gradient(135deg, #f8f0fc, #f3e8ff);
+    border-left: 5px solid var(--cor-secundaria);
+    border-radius: 0 1rem 1rem 0;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.caracteristicas-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.caracteristicas-lista .badge {
+    background: var(--cor-secundaria);
+    font-weight: 500;
+    padding: 0.45rem 0.9rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+}
+
+.btn-voltar {
+    background: transparent;
+    border: 2px solid var(--cor-primaria);
+    color: var(--cor-primaria);
+    border-radius: 0.75rem;
+    padding: 0.65rem 1.75rem;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.btn-voltar:hover {
+    background: var(--cor-primaria);
+    color: white;
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.9rem;
+}
+
+/* ===== Animações ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 576px) {
+    .resultado-header h1 {
+        font-size: 2.1rem;
+    }
+    .resultado-header .icone-signo {
+        font-size: 3.5rem;
+    }
+    .hero-card .card-body {
+        padding: 1.75rem 1.25rem;
+    }
+}
